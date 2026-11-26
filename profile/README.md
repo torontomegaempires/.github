@@ -15,4 +15,4 @@ New players are always welcome, and no experience is needed.
 | | |
 |---|---|
 | **[Megatracker](https://megatracker.torontomegaempires.com)** | A phone-friendly purchase and game tracker for Mega Empires: Advance costs after credits, funds, cities, calamities, goals and more. [Source](https://github.com/torontomegaempires/megatracker) |
-| **[torontomegaempires.com](https://torontomegaempires.com)** | The group's home site: upcoming games, game reports, photos and player stats. [Source](https://github.com/torontomegaempires/torontomegaempires.github.io) |
+| **[torontomegaempires.com](https://torontomegaempires.com)** | The group's home site: upcoming games, game reports, photos and player stats. |
